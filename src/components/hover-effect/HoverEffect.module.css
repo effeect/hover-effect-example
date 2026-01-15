@@ -1,0 +1,10 @@
+/* Simple CSS trick to make it look like the button is moving up when hovered */
+.hoverEffect {
+  transition: transform 0.3s ease;
+}
+
+.hoverEffect:hover {
+  transform: translateY(-10px);
+  /* Uncomment below to have it go sideways instead of up and down*/
+  /* transform: translateX(-10px); */
+}
